@@ -1,0 +1,14 @@
+# Dependencias de node.js
+node_modules/
+
+#Variables de entorno y credenciales 
+.env
+
+#Archivos de registro
+dist/
+coverage/
+
+#Archivos del sistema
+.DS_Store
+Thumbs.db
+
