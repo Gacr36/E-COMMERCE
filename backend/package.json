@@ -1,7 +1,7 @@
 {
     "name":"backend",
     "version":"1.0.0",
-    "descripcion":"Backeend del proyecto E-COMMERCE",
+    "description":"Backeend del proyecto E-COMMERCE",
     "main":"index.js",
     "scripts": {
         "start":"node index.js",
